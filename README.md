@@ -1,11 +1,9 @@
 # SQL Notes of Fundamentals | Leetcode SQL 50 Solutions and Reminders
 
 ## Project Overview
-The SQL Notes only include the first two parts of the fundamental and intermediate SQL syntax, as well as additional notes on Views (Ch7), Indexes (Ch14), and Window Functions that are not covered in the course.   
+The SQL Notes only include the first two parts of the fundamental and intermediate SQL syntax, as well as additional notes on Views (Ch7), Indexes (Ch14), and **Window Functions** that are not covered in the course.
+The SQL Solutions indicated answers of **Leetcode SQL 50 Problem Set** written by author.
   
-**Leetcode SQL 50 Problem Set**: https://leetcode.com/studyplan/top-sql-50/  
-**Chinese Version**: https://leetcode.cn/studyplan/sql-free-50/ 
-
 ## Project Sources
 This repository contains SQL course notes based on the course "Code With Mosh" by @mosh-hamedani.  
 Video source (beware of unknown authorization):  
@@ -15,6 +13,8 @@ For those who seek course materials, please check out the folder.
 
 For those who seek the complete notes of the entire course, please refer to the article written by @JiaqiFan42, noting that the language of the link is Chinese: https://zhuanlan.zhihu.com/p/222865842  
  
+**Leetcode SQL 50 Problem Set**: https://leetcode.com/studyplan/top-sql-50/  
+**Chinese Version**: https://leetcode.cn/studyplan/sql-free-50/ 
 
 ### Course Structure
 
